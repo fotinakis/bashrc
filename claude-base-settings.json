@@ -7,5 +7,6 @@
   "attribution": {
     "commit": "",
     "pr": ""
-  }
+  },
+  "autoCompactWindow": 400000
 }
